@@ -1,22 +1,3 @@
-
-
-## 📌 About This Project
-
-TryHackMe Free Rooms Tracker is a categorized collection of TryHackMe rooms designed to help beginners and cybersecurity enthusiasts improve their practical security skills.
-
-This repository provides a simple checklist to track completed rooms, explore different cybersecurity domains, and maintain a structured learning journey.
-
-Whether you're interested in penetration testing, SOC operations, networking, Linux, or web application security, this tracker helps organize your hands-on practice.
-
-## 🎯 Project Objectives
-
-- Discover free TryHackMe learning rooms.
-- Organize rooms by cybersecurity domain.
-- Track completed and pending rooms.
-- Build practical cybersecurity knowledge.
-- Support beginners preparing for cybersecurity careers.
-- Encourage continuous hands-on learning.
-
 ## 📚 Learning Categories
 
 | Category | Description |
